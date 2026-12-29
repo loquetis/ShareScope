@@ -1,0 +1,57 @@
+name: Feature request
+description: Suggest an improvement for ShareScope
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. ShareScope stays read-only: it lists shares and permissions and does not change them.
+
+        Do **not** use this form for security vulnerabilities. Report those privately as described in the [security policy](https://github.com/loquetis/ShareScope/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: ShareScope version
+      description: Optional. The version you are using, if this request comes from current behavior.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other / not applicable
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What audit, reporting, or workflow problem should ShareScope solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should ShareScope behave? Mention the desktop app, command line, CSV/HTML export, or Active Directory if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other ways you have tried to handle this, if any.
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context, logs, or screenshots
+      description: Mockups, sample output, or screenshots. Redact anything you do not want public.
+    validations:
+      required: false

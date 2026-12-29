@@ -1,0 +1,83 @@
+name: Bug report
+description: Report a problem with ShareScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. ShareScope is a read-only SMB share auditor for Windows 10 and Windows 11.
+
+        Do **not** use this form for security vulnerabilities. Report those privately as described in the [security policy](https://github.com/loquetis/ShareScope/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: ShareScope version
+      description: The version shown in the app, in `--help`, or on the release you downloaded.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system / platform
+      description: ShareScope runs on 64-bit Windows 10 and Windows 11. Choose Other if you hit a build or test issue on another OS.
+      options:
+        - Windows 11
+        - Windows 10
+        - Other (build or tests)
+    validations:
+      required: true
+  - type: input
+    id: os-details
+    attributes:
+      label: OS details
+      description: Edition, build number, or other platform details if you know them.
+      placeholder: "Windows 11 24H2, 64-bit"
+    validations:
+      required: false
+  - type: dropdown
+    id: run-mode
+    attributes:
+      label: How were you running ShareScope?
+      options:
+        - Desktop app
+        - Command line
+        - Demo mode (`--demo`)
+        - Building or running tests from source
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do? Include target servers only if they are safe to share (no secrets).
+      placeholder: |
+        1. Start ShareScope
+        2. Add server ...
+        3. Scan shares
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect ShareScope to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include risk results, error text, or exit codes if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or export snippets
+      description: Paste logs or command output, or drag in screenshots. Redact server names, account names, and paths you do not want public.
+      render: shell
+    validations:
+      required: false

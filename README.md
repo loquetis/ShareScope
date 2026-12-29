@@ -110,6 +110,10 @@ The test project targets `net8.0` and does not call Windows networking APIs. Sha
 - The account running ShareScope needs permission to read the share and the folder. A share that cannot be read is kept in the results with a review note.
 - The Windows readers are compiled for `win-x64`. This repository's tests do not execute them.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
